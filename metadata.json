@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Super-Mentor IELTS",
+  "description": "A fun, high-energy IELTS mentor for Uyen using Gemini 2.5 Live Audio, Search, and TTS.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
